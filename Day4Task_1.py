@@ -2,7 +2,7 @@
 import pandas as pd
 import matplotlib.pyplot as plt
 
-df = pd.read_csv("17-12-2026/employees.csv")
+df = pd.read_csv("employees.csv")
 print("---------------------------------------------")
 print(df)
 print("---------------------------------------------")
